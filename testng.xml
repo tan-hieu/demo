@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="DienMayXanhLoginSuite">
+    <test name="LoginTests">
+        <classes>
+            <!-- package + tên class test -->
+            <class name="com.fpoly.test.DienMayXanhLoginTests"/>
+        </classes>
+    </test>
+</suite>
